@@ -1,0 +1,140 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #e16c6c;
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.contenedor {
+  background-color: white;
+  width: 100%;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 10px;
+  border-top: 6px solid #8e2b2b;
+  box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #8e2b2b;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: gray;
+  margin-bottom: 25px;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ff9595;
+  border-radius: 5px;
+}
+
+.cabecera-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+  font-size: 13px;
+  font-weight: bold;
+  color: gray;
+}
+
+.fila {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.criterio {
+  background-color: #f7f7f7;
+}
+
+.suma-pesos {
+  background-color: #f5f5f5;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+}
+
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #8e2b2b;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8e2b2b;
+}
+
+#errores {
+  margin-top: 20px;
+  background-color: #ffe5e5;
+  color: #c0392b;
+  padding: 15px;
+  border-radius: 5px;
+  line-height: 1.6;
+}
+
+#resultado {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+#resultado p {
+  margin-bottom: 10px;
+}
+
+.oculto {
+  display: none;
+}
+
+.excelente {
+  background-color: #ff0000;
+}
+
+.bueno {
+  background-color: #fe4f4f;
+}
+
+.regular {
+  background-color: #ff8c8c;
+}
+
+.insuficiente {
+  background-color: #ffc1c1;
+}
